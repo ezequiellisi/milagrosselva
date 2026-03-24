@@ -1,0 +1,143 @@
+:root {
+    --verde: rgb(73, 206, 143);
+    --morado: rgb(212, 165, 247);
+    --negro: #000;
+    --blanco: #fff;
+}
+
+.navbar-nav .nav-link {
+    color: #000;
+    opacity: 1;
+}
+
+.navbar-nav .nav-link:hover {
+    color: var(--verde);
+}
+
+h2 {
+    color: var(--verde);
+    font-weight: 600;
+}
+
+h3 {
+    color: var(--negro);
+    font-weight: 600;
+}
+
+h4 {
+    color: var(--negro);
+    font-weight: 400;
+}
+
+.custom-card {
+    border: 2px solid var(--verde);
+    border-radius: 12px;
+    background-color: var(--blanco);
+}
+
+.custom-card .card-text {
+    color: var(--negro);
+}
+
+.accordion-button {
+    color: var(--negro);
+    font-weight: 500;
+}
+
+.accordion-button:not(.collapsed) {
+    background-color: var(--blanco);
+    color: var(--negro);
+    box-shadow: none;
+}
+
+.accordion-body {
+    background-color: var(--blanco);
+    color: var(--negro);
+}
+
+.profile-img {
+    image-rendering: -webkit-optimize-contrast;
+    width: 170px;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+    margin: 1rem auto 0;
+    border-radius: 12px;
+}
+
+.accordion-body h4 {
+    color: var(--morado);
+    font-weight: 600;
+    margin-top: 1rem;
+}
+
+.accordion-button:not(.collapsed)::after {
+    filter: brightness(0.6);
+}
+
+.accordion-item {
+    border-bottom: 1px solid var(--verde);
+}
+
+.accordion-button h3 {
+    color: var(--negro);
+}
+
+.footer {
+    border-top: 2px solid var(--verde);
+    padding: 2rem 0;
+}
+
+.footer h4 {
+    color: var(--verde);
+    font-weight: 600;
+    margin-bottom: 1rem;
+}
+
+.footer p {
+    color: var(--negro);
+    margin-bottom: 0;
+}
+
+.footer-link:hover {
+    color: var(--verde);
+}
+
+.accordion-title {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: var(--morado);
+}
+
+.accordion-button {
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+}
+
+.footer i {
+    color: var(--verde);
+    font-size: 1.1rem;
+}
+
+.footer-link:hover i {
+    color: var(--morado);
+}
+
+@media (min-width: 992px) {
+    .logo-principal {
+        max-width: 300px;
+        margin-top: 2rem;
+        margin-bottom: 2rem;
+    }
+}
+
+body {
+    background-color: var(--blanco);
+}
+
+.footer-link {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: #000;
+    text-decoration: none;
+}
